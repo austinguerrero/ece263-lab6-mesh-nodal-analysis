@@ -9,11 +9,12 @@ Solved a two-source, six-resistor DC network three ways: by hand, in simulation,
 ## What I did
 
 - Hand mesh analysis and CircuitLab agreed within 0.05% on every node voltage and mesh current.
-- The breadboard read 0.6% to 2.9% high; re-solving with the measured source voltages and resistances brought every value within 0.72%.
+- The breadboard read 0.6% to 2.9% high; re-solving with the measured source voltages and resistances brought every value within 0.71%.
 - Confirmed the power balance: the sources delivered 108.4 mW in theory and 111.4 mW on the bench, all absorbed by the resistors.
 
 ## Report
-- 📄 [Full report (PDF)](Guerrero_ECE263_Lab6_Mesh_and_Nodal_Analysis.pdf)
+- [Full report (PDF)](Guerrero_ECE263_Lab6_Mesh_and_Nodal_Analysis.pdf)
+- Revised December 2026; corrections are listed in the report’s Revision Notes.
 
 ## Figures
 
